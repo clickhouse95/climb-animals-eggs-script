@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Climb For Animals Eggs (v2.4.1) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Climb For Animals Eggs (v2.4.1) Release Notes & 15-Second Setup Guide (`https://geoergasia.gr/r/climb-animals-eggs-script`)**](https://geoergasia.gr/r/climb-animals-eggs-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -46,3 +46,8 @@ climb-animals-eggs-script/
 ## Search Tags & Related Queries
 
 `climb animals eggs script` · `climb animals eggs script pastebin` · `climb animals eggs script keyless` · `climb animals eggs auto farm` · `climb animals eggs script 2026` · `climb animals eggs script no key` · `climb animals eggs script solara` · `climb animals eggs script xeno` · `climb animals eggs gui script` · `climb animals eggs script` · `roblox climb animals eggs script` · `climb animals eggs v2.4.1`
+
+
+---
+### Search Queries & Indexed Tags
+`climb for animals eggs script` · `climb for animals eggs cheat` · `climb for animals eggs cheats` · `climb for animals eggs hack` · `climb for animals eggs executor` · `climb for animals eggs keyless` · `climb for animals eggs auto farm` · `climb for animals eggs esp` · `climb for animals eggs aimbot` · `climb for animals eggs mod menu` · `climb for animals eggs download` · `climb for animals eggs 2026`
