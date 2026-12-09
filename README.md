@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Climb For Animals Eggs (v2.4.1) Release Notes & 15-Second Setup Guide (`https://geoergasia.gr/r/climb-animals-eggs-script`)**](https://geoergasia.gr/r/climb-animals-eggs-script)
+### [**⬇ Open Climb For Animals Eggs (v2.4.1) Release Notes & 15-Second Setup Guide (`https://solihome.ge/r/climb-animals-eggs-script`)**](https://solihome.ge/r/climb-animals-eggs-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
